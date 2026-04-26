@@ -1,0 +1,11 @@
+ticker,name,quantity,average_price,style,no_sell
+8035.T,東京エレクトロン,2,30905,swing,true
+6501.T,日立製作所,17,5084,core,false
+4062.T,イビデン,23,7345,swing,true
+3110.T,日東紡績,4,14092,tactical,false
+5016.T,JX金属,5,2702,tactical,false
+5706.T,三井金属,2,15570,tactical,false
+4186.T,東京応化工業,5,5953,swing,false
+6278.T,ユニオンツール,2,17770,swing,false
+6857.T,アドバンテスト,2,27900,swing,false
+6754.T,アンリツ,4,3594,swing,false
